@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #0B0B0B;
+  --foreground: #FFFFFF;
+  --card: #151515;
+  --card-foreground: #A4A4A4;
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: #C2C2C2;
+  --muted-foreground: #3F3F3F;
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+}
+
+@theme inline {
+  --font-inter: var(--font-inter);
+  --font-manrope: var(--font-manrope);
+	--font-logo: var(--font-logo);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+body {
+  @apply bg-background text-foreground font-inter scroll-smooth;
+}
+.section{
+	@apply relative py-20 md:py-32 overflow-hidden;
+}
+.layout{
+	@apply container mx-auto px-4 sm:px-6 lg:px-8;
+}
+.about-box{
+	@apply bg-white/10 backdrop-blur-sm rounded-2xl p-4 sm:p-8 w-28 sm:w-48 h-28 sm:h-48 md:w-56 md:h-56 flex items-center justify-center shadow-2xl;
+}
+.label{
+	@apply block text-sm text-card-foreground font-manrope;
+}
+.input {
+	@apply w-full px-6 py-4 bg-card text-card-foreground rounded-[8px] border border-muted-foreground placeholder:text-muted-foreground;
+}
+.btn {
+	@apply bg-foreground text-background font-manrope font-semibold rounded-[12px] py-3;
+}
+input:focus, textarea:focus {
+	@apply outline-none;
+}
+.decorate-text {
+	background: linear-gradient(180deg, #ffffff 0%, #696969 100%);
+  background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}

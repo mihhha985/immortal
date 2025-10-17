@@ -1,0 +1,158 @@
+{
+  "project": {
+    "name": "Immortal AI Website",
+    "description": "Landing page for an AI consulting and automation company, focusing on minimalistic dark aesthetics, motion effects, and structured content sections.",
+    "technologies": ["React", "Tailwind CSS", "shadcn/ui"],
+    "responsive": true,
+    "design_language": "Dark futuristic minimalism with smooth lighting and glassmorphism"
+  },
+  "global_styles": {
+    "file": "src/global.css",
+    "variables": {
+      "--background": "#0B0B0B",
+      "--foreground": "#FFFFFF",
+      "--card": "#151515",
+      "--card-foreground": "#A4A4A4",
+      "--muted-foreground": "#3F3F3F"
+    }
+  },
+  "animations": {
+    "library": "framer-motion",
+    "types": ["fade-in", "slide-up", "scroll-reveal", "hover-scale", "spotlight-glow"]
+  },
+	"layout": {
+    "header": {
+      "logo": "Immortal AI",
+      "nav": [
+        { "label": "Главная", "href": "#home" },
+        { "label": "Кейсы", "href": "#cases" },
+        { "label": "Процессы", "href": "#process" },
+        { "label": "Контакты", "href": "#contact" }
+      ],
+      "cta_button": { "label": "Связаться", "href": "#contact" },
+      "style": {
+        "position": "fixed",
+        "background": "transparent",
+        "backdrop_blur": true
+      }
+    },
+    "hero_section": {
+      "id": "home",
+      "title": {
+				"content": "Ваш бизнес в новой системе координат",
+				"style": {
+					"background": "var(--gradient-white-500, linear-gradient(180deg, var(--Base-White, #FFF) 0%, var(--Gray-500, #696969) 100%))",
+					"background-clip": "text",
+					"-webkit-background-clip": "text",
+					"-webkit-text-fill-color": "transparent",
+					"font-family": "HelveticaNeueCyr"
+				}
+			},
+      "subtitle": {
+				"content": "Анализируем процессы, выявляем точки роста и внедряем AI-решения.",
+				"style": {
+					"color": "var(--card-foreground)",
+					"font-family": "Manrope"
+				}
+			},
+      "text_align": "center",
+      "visual_effect": "spotlight from top with radial gradient and subtle motion",
+      "animation": "fade-in-up",
+      "height": "100vh"
+    },
+    "about_section": {
+      "id": "about",
+      "title": "Помогаем клиентам анализировать свои процессы, выявлять точки роста и внедрять",
+      "description": "кастомные AI-решения, которые повышают эффективность, снижают риски и исключают влияние человеческого фактора.",
+      "illustrations": "3D-like abstract AI spheres rendered with soft glow",
+      "layout": "transparent background",
+			 "responsive": "true"
+    },
+    "services_section": {
+      "id": "services",
+      "title": "Где технологии встречаются с бизнесом",
+      "subtitle": "Наши компетенции",
+      "cards": [
+        {
+          "title": "AI Аналитика и автоматизация процессов",
+          "description": "Инструменты для ускорения анализа и оптимизации цепей поставок и финансовых систем.",
+          "icon": "activity"
+        },
+        {
+          "title": "Корпоративные AI-платформы",
+          "description": "Создание интегрированных интеллектуальных систем для бизнеса.",
+          "icon": "cpu"
+        },
+        {
+          "title": "Предиктивная аналитика",
+          "description": "Прогнозирование бизнес-показателей и трендов.",
+          "icon": "line-chart"
+        },
+        {
+          "title": "Интеллектуальные дашборды",
+          "description": "Визуализация данных и KPI с интерактивными компонентами.",
+          "icon": "layout-dashboard"
+        },
+        {
+          "title": "Разработка и интеграция ML-моделей",
+          "description": "Создание и обучение кастомных моделей машинного обучения.",
+          "icon": "layers"
+        },
+        {
+          "title": "Технический консалтинг",
+          "description": "Цифровая трансформация и архитектура AI-инфраструктур.",
+          "icon": "cog"
+        }
+      ]
+    },
+    "process_section": {
+      "id": "process",
+      "title": "Пошаговая система работы",
+      "steps": [
+        {
+          "step_number": "01",
+          "title": "Знакомство",
+          "description": "Обсуждаем бизнес-цели и определяем направления развития."
+        },
+        {
+          "step_number": "02",
+          "title": "Техническое задание",
+          "description": "Формируем систему аналитики и подбираем AI-инструменты."
+        },
+        {
+          "step_number": "03",
+          "title": "Презентация",
+          "description": "Демонстрируем результаты и внедряем готовое решение."
+        }
+      ],
+      "layout": "horizontal slider",
+      "animation": "slide-in"
+    },
+    "contact_section": {
+      "id": "contact",
+      "title": "Готовы поговорить?",
+      "subtitle": "Оставьте заявку — мы свяжемся с вами для первичного анализа.",
+      "form_fields": [
+        { "label": "Имя", "type": "text", "placeholder": "Введите имя" },
+        { "label": "Компания", "type": "text", "placeholder": "Название компании" },
+        { "label": "Email", "type": "email", "placeholder": "yourmail@gmail.com" },
+        { "label": "Сообщение", "type": "textarea", "placeholder": "Расскажите о своём проекте" }
+      ],
+      "submit_button": { "label": "Отправить" },
+      "contacts": {
+        "email": "hello@immortal.com",
+        "telegram": "telegram_link"
+      },
+      "background_effect": "subtle glowing orbit lines"
+    },
+    "footer": {
+      "text": "©2025 Immortal. Все права защищены.",
+      "social_links": ["LinkedIn", "Telegram", "Email"],
+      "style": {
+        "text_align": "center",
+        "font_size": "0.875rem",
+        "color": "var(--color-muted)"
+      }
+    }
+  }
+}
