@@ -29,7 +29,7 @@ export function HeroSection() {
 				animate={{ opacity: 1, scale: 1, y: 0 }}
 				transition={{ duration: 0.8 }}
 				className="relative z-10 max-w-5xl mx-auto text-center space-y-6 lg:space-y-8">
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-20 decorate-text">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-12 sm:leading-16 lg:leading-20 decorate-text">
           Ваш бизнес в новой
           <br />
           sиcте(V)ме к##рдин@т

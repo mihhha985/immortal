@@ -49,7 +49,7 @@ export function ServicesSection() {
           <p className="mb-4 text-sm text-card-foreground">[Наши компетенции]</p>
           <h2 className="decorate-text text-4xl leading-tight md:text-5xl lg:text-6xl">
             Где технологии встречаются
-            <br />с бизнесом
+            <br className="hidden md:inline" /> с бизнесом
           </h2>
         </div>
 

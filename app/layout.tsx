@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Inter, Manrope, Geist_Mono } from "next/font/google"
+import { Toaster } from "@/components/ui/sonner"
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -34,6 +35,7 @@ export default function RootLayout({
     <html lang="en" className='scroll-smooth'>
       <body className={`${inter.variable} ${manrope.variable} ${geistMono.variable} antialiased`}>
         {children}
+				<Toaster />
       </body>
     </html>
   )

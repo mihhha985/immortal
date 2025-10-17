@@ -156,7 +156,7 @@ export function ProcessSection() {
                   }}
                 >
                   <div
-                    className={`relative z-10 w-[320px] sm:w-[540px] h-[450px] rounded-3xl p-12 flex flex-col justify-between transition-all duration-700 ${
+                    className={`relative z-10 w-[340px] sm:w-[540px] h-[450px] rounded-3xl p-12 flex flex-col justify-between transition-all duration-700 ${
                       position === "center"
                         ? "bg-card border border-muted-foreground"
                         : "bg-card/50 border border-muted-foreground/30"

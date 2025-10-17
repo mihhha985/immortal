@@ -8,8 +8,8 @@
   --foreground: #FFFFFF;
   --card: #151515;
   --card-foreground: #A4A4A4;
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
+  --popover: #151515;
+  --popover-foreground: #A4A4A4;
   --primary: oklch(0.205 0 0);
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
@@ -20,9 +20,9 @@
   --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --border: #C2C2C2;;
+  --input: #FFFFFF;
+  --ring: #3F3F3F;
 }
 
 @theme inline {
@@ -68,7 +68,7 @@
 }
 
 body {
-  @apply bg-background text-foreground font-inter scroll-smooth;
+  @apply min-w-[360px] bg-background text-foreground font-inter scroll-smooth;
 }
 .section{
 	@apply relative py-20 md:py-32 overflow-hidden;
@@ -77,7 +77,8 @@ body {
 	@apply container mx-auto px-4 sm:px-6 lg:px-8;
 }
 .about-box{
-	@apply bg-white/10 backdrop-blur-sm rounded-2xl p-4 sm:p-8 w-28 sm:w-48 h-28 sm:h-48 md:w-56 md:h-56 flex items-center justify-center shadow-2xl;
+	@apply bg-white/10 backdrop-blur-sm rounded-2xl p-4 sm:p-8 w-28 sm:w-48 h-28 sm:h-48 md:w-56 md:h-56 flex items-center justify-center shadow-2xl
+	bg-center bg-no-repeat bg-contain bg-origin-content;
 }
 .label{
 	@apply block text-sm text-card-foreground font-manrope;
