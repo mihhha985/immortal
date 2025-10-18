@@ -42,8 +42,8 @@ const requisites: RequisiteItem[] = [
   {
     label: "\u0412\u0438\u0434\u044b \u0434\u0435\u044f\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u0438",
     value: [
-      "\u0420\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0430, \u0432\u043d\u0435\u0434\u0440\u0435\u043d\u0438\u0435 \u0438 \u0441\u043e\u043f\u0440\u043e\u0432\u043e\u0436\u0434\u0435\u043d\u0438\u0435 AI-\u0440\u0435\u0448\u0435\u043d\u0438\u0439,",
-      "\u0430\u043d\u0430\u043b\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0438 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0437\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0445 \u0441\u0438\u0441\u0442\u0435\u043c.",
+      "Разработка, внедрение и сопровождение AI-решений,",
+      "аналитических и автоматизированных систем.",
     ],
   },
 ]
@@ -69,17 +69,17 @@ export default function RequisitesPage() {
             </h1>
           </div>
 
-          <div className="mt-16 rounded-[32px] border border-white/10 bg-white/[0.02] backdrop-blur-xl shadow-[0_20px_60px_rgba(0,0,0,0.45)]">
+          <div className="mt-16 rounded-[24px] border border-white/10 bg-white/[0.02] backdrop-blur-xl shadow-[0_20px_60px_rgba(0,0,0,0.45)] p-4">
             <dl className="divide-y divide-white/5">
               {requisites.map((item) => (
                 <div
                   key={item.label}
-                  className="flex flex-col gap-3 px-6 py-6 sm:px-10 sm:py-8 md:flex-row md:items-baseline md:gap-8"
+                  className="flex flex-col gap-3 px-4 py-2 sm:px-8 sm:py-4 md:flex-row md:items-baseline md:gap-8"
                 >
-                  <dt className="text-sm font-medium text-card-foreground md:w-1/3 lg:w-1/4">
+                  <dt className="font-medium text-card-foreground md:w-1/3 lg:w-1/4">
                     {item.label}
                   </dt>
-                  <dd className="text-lg font-medium text-white md:flex-1 md:text-right">
+                  <dd className="text-sm md:flex-1 md:text-right">
                     {Array.isArray(item.value) ? (
                       item.value.map((line, index) => (
                         <span

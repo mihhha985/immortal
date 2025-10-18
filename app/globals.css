@@ -98,3 +98,29 @@ input:focus, textarea:focus {
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 }
+.tilt{
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 50px;
+	height: 50px;
+	background: rgba(255, 255, 255, 0.1);
+	box-shadow: 0 25px 35px rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+	transform-style: preserve-3d;
+	perspective: 1000px;
+	transition: all 0.3s ease;
+}
+.tilt:hover {
+	background: var(--clr);
+	box-shadow: 0 25px 35px rgba(0, 0, 0, 0.25);
+}
+.tilt > svg {
+	pointer-events: none;
+	transition: all 0.3s ease;
+}
+.tilt:hover > svg {
+	transform: translateZ(10px);
+	scale: 1.2;
+}

@@ -15,11 +15,10 @@ export function Footer() {
 	const footerRef = useRef<HTMLElement>(null);
   useEffect(() => {
 		let tiltElements = document.querySelectorAll('.tilt') as NodeListOf<HTMLElement>;
-    VanillaTilt.init(tiltElements, {
-      max: 25,
+    VanillaTilt.init([...tiltElements], {
+      max: 30,
       speed: 400,
       glare: true,
-      "max-glare": 0.1,
     });
   }, []);
 
@@ -45,7 +44,7 @@ export function Footer() {
         {/* Top section with logo and social icons */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
           {/* Logo */}
-          <Link href="#home" className="flex items-center gap-2 group">
+          <Link href="/#home" className="flex items-center gap-2 group">
             <span className="text-2xl font-light">Imm</span>
             <div className="w-6 h-8 border-2 border-white rounded-sm" />
             <span className="text-2xl font-light">rtal</span>
@@ -57,9 +56,9 @@ export function Footer() {
               href="https://t.me/"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-12 h-12 flex items-center justify-center bg-white/10 hover:bg-(--clr) rounded-lg transition-colors transform-3d tilt"
+              className="tilt"
               aria-label="telegram"
-							style={{"--clr": "#0088cc"} as React.CSSProperties}
+							style={{"--clr": "rgb(0%, 53%, 80%, 0.2)"} as React.CSSProperties}
 							onMouseEnter={e => changeFooterBg(e)}
 							onMouseLeave={resetFooterBg}
             > 
@@ -69,9 +68,9 @@ export function Footer() {
               href="https://wa.me/"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-12 h-12 flex items-center justify-center bg-white/10 hover:bg-(--clr) rounded-lg transition-colors transform-3d tilt"
+              className="tilt"
               aria-label="whatsapp"
-							style={{"--clr": "#25D366"} as React.CSSProperties}
+							style={{"--clr": "gb(15%, 83%, 40%, 0.1)"} as React.CSSProperties}
 							onMouseEnter={e => changeFooterBg(e)}
 							onMouseLeave={resetFooterBg}
             >
@@ -81,9 +80,9 @@ export function Footer() {
               href="https://vk.com/immortalai"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-12 h-12 flex items-center justify-center bg-white/10 hover:bg-(--clr) rounded-lg transition-colors transform-3d tilt"
+              className="tilt"
               aria-label="vk"
-							style={{"--clr": "#5B7FBA"} as React.CSSProperties}
+							style={{"--clr": "rgb(36%, 50%, 73%, 0.2)"} as React.CSSProperties}
 							onMouseEnter={e => changeFooterBg(e)}
 							onMouseLeave={resetFooterBg}
             >
