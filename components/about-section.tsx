@@ -32,7 +32,7 @@ export function AboutSection() {
         {/* Main content with geometric shapes */}
         <div className="relative z-10">
 
-        	<div className="relative min-h-[450px] sm:min-h-[600px] lg:min-h-[700px] flex items-start sm:items-center justify-center px-4 z-0">
+        	<div className="relative min-h-[450px] md:min-h-[600px] lg:min-h-[700px] flex items-start sm:items-center justify-center px-4 z-0">
             <div
 						 	ref={scope}
 							className="text-center max-w-4xl">
@@ -48,7 +48,8 @@ export function AboutSection() {
           </div>
 
           <div 
-						className="absolute translate-0 sm:-translate-x-[10%] md:translate-0 -bottom-10  md:left-0 md:bottom-0 md:top-0 md:right-0 z-50 flex items-center justify-center gap-5">
+						id="about-shapes"
+						className="absolute left-1/2 -translate-x-1/2 md:translate-0 -bottom-10 sm:-bottom-20 md:left-0 md:bottom-0 md:top-0 md:right-0 z-50 flex items-center justify-center gap-5">
             {/* Top Left Card */}
             <motion.div
 							whileTap={{opacity: 0.1}}
