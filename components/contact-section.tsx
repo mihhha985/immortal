@@ -1,9 +1,9 @@
 "use client"
 
 import Link from "next/link"
-import { useState } from "react"
-import { motion } from "framer-motion"
-import { set, useForm } from "react-hook-form"
+import { useState, useEffect, use } from "react"
+import { motion, useAnimate, useInView } from "framer-motion"
+import { useForm } from "react-hook-form"
 import { z } from "zod"
 import { toast } from "sonner"
 import { zodResolver } from "@hookform/resolvers/zod"
@@ -41,8 +41,24 @@ const contactSchema = z.object({
 type ContactFormValues = z.infer<typeof contactSchema>
 
 export function ContactSection() {
+	const [scope, animate] = useAnimate();
+	const isInView = useInView(scope, { once: true });
 	const [buttonStatus, setButtonStatus] = useState<ButtonStatus>("default");
 	const [pending, setPending] = useState<boolean>(false);
+
+	useEffect(() => {
+		if (isInView) {
+			animate(
+				scope.current,
+				{ opacity: 1, y: 0 },
+				{ delay: 0.4, duration: 1.2, ease: "easeOut" }
+			);
+			animate("#form-child",
+				{ opacity: 1, y: 0 },
+				{ delay: 0.8, duration: 1, ease: "easeOut" }
+			);
+		}
+	}, [isInView]);
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactSchema),
@@ -85,7 +101,7 @@ export function ContactSection() {
         <motion.div
           initial={{ opacity: 0, y: -80 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5, duration: 1, ease: "linear" }}
+          transition={{ delay: 0.8, duration: 1, ease: "linear" }}
           viewport={{ once: true }}
           className="max-w-3xl mx-auto text-center mb-12"
         >
@@ -97,10 +113,8 @@ export function ContactSection() {
           </p>
         </motion.div>
 				<motion.div
+					ref={scope}
           initial={{ opacity: 0, y: 180 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5, duration: 1.2, ease: "linear" }}
-          viewport={{ once: true }}
           className="max-w-2xl mx-auto"
         >
         	<Form {...form}>
@@ -183,13 +197,7 @@ export function ContactSection() {
             </div>
           </form>
         </Form>
-				</motion.div>
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.6, duration: 0.6, ease: "linear" }}
-          viewport={{ once: true }}
-        >
+				<motion.div id="form-child" initial={{ opacity: 0, y: 40 }}>
           <p className="text-sm text-card-foreground text-center pt-5">
             Не любите формы?
           </p>
@@ -204,6 +212,7 @@ export function ContactSection() {
             </Link>
           </div>
         </motion.div>
+				</motion.div>
       </div>
     </section>
   )
